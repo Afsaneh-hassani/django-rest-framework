@@ -5,6 +5,17 @@ source:
 
 # Pagination
 
+# Pagination
+
+> **Important Note on Ordering:**  
+> Pagination relies heavily on the ordering of the queryset to provide consistent and reliable results across multiple pages.  
+> It is essential to ensure that your queryset is explicitly ordered, especially when using pagination classes like `CursorPagination` that require a unique and stable ordering field.  
+> Failure to set a proper ordering can result in duplicated, missing, or inconsistent items appearing between pages.
+
+> Django provides a few classes that help you manage paginated data – that is, data that’s split across several pages, with “Previous/Next” links.
+>
+> &mdash; [Django documentation][cite]
+
 > Django provides a few classes that help you manage paginated data – that is, data that’s split across several pages, with “Previous/Next” links.
 >
 > &mdash; [Django documentation][cite]
